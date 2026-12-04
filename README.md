@@ -47,7 +47,7 @@ Hi, I'm Isaac, a 3D web developer from the beautiful Dominican Republic. I speci
 ### 😁 Daily Joke
 
 > **Joke of the Day:**
-> _Why do programmers prefer dark mode? Because light attracts bugs._
+> _What do you call a Python script that you can’t stop? A runaway process._
 
 <!--ENDS_HERE_QUOTE_CARD-->
 
