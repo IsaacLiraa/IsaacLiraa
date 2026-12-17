@@ -47,7 +47,7 @@ Hi, I'm Isaac, a 3D web developer from the beautiful Dominican Republic. I speci
 ### 😁 Daily Joke
 
 > **Joke of the Day:**
-> _Why was the developer late for work? Because they were stuck in a recursive loop._
+> _Why did the developer write a love letter in code? Because they were just trying to 'express' their feelings._
 
 <!--ENDS_HERE_QUOTE_CARD-->
 
