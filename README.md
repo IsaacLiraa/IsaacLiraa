@@ -47,7 +47,7 @@ Hi, I'm Isaac, a 3D web developer from the beautiful Dominican Republic. I speci
 ### 😁 Daily Joke
 
 > **Joke of the Day:**
-> _What do you call a Python script that you can’t stop? A runaway process._
+> _Why do developers always mix up Christmas and Halloween? Because OCT 31 == DEC 25._
 
 <!--ENDS_HERE_QUOTE_CARD-->
 
